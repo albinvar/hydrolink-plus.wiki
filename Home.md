@@ -5,6 +5,10 @@ Welcome to the HydroLink Plus Wiki!
 
 This project aims to develop a compact and standalone module designed to upgrade traditional water meters into Smart Water Meters by integrating IoT and AI technologies. The system provides a comprehensive and efficient solution for water usage monitoring, control, and management.
 
+> [!WARNING]
+> This project is currently in development and is not yet ready for production use. Please check back regularly for updates and changes. 
+
+
 **Table of Contents**
 -----------------
 
