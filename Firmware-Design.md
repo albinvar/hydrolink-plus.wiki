@@ -23,8 +23,6 @@
 
 ## Introduction
 
-The HydroLink Plus project is designed to convert traditional water meters into intelligent, IoT-enabled devices capable of real-time data monitoring, water usage regulation, and automated control. By integrating solar power, AI, and remote communication, HydroLink Plus enables smart water management for municipalities, industries, and households.
-
 The **firmware** is the central element that coordinates all operations of the HydroLink Plus system, ensuring that each water meter functions seamlessly while interacting securely with the central Authority Server.
 
 ---
