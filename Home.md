@@ -109,18 +109,3 @@ The Smart Water Metering System is designed to revolutionize water management fo
 3. **What are the benefits of using the system?**
 4. **How do I install and set up the system?**
 5. **How do I use the system?**
-
-You can add more pages and sections as needed, and customize the content to fit your project's specific needs.
-
-To create a GitHub Wiki, follow these steps:
-
-1. Go to your GitHub repository.
-2. Click on the "Wiki" tab.
-3. Click on the "New page" button.
-4. Enter the title and content of your page.
-5. Use Markdown formatting to style your content.
-6. Click "Save page" to save your changes.
-
-You can also use the GitHub Wiki editor to create and edit pages. The editor provides a simple and intuitive interface for creating and formatting content.
-
-I hope this helps! Let me know if you have any questions or need further assistance.
