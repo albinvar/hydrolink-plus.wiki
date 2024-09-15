@@ -1,0 +1,1 @@
+Explanation of the OTA update process and fail-safe mechanisms.
