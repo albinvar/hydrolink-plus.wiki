@@ -1,0 +1,1 @@
+Description of the power-saving mechanisms and deep sleep modes used to optimize battery life.
