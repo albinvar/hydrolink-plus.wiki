@@ -1,0 +1,1 @@
+Explanation of how predictive maintenance is implemented in the system.
