@@ -1,0 +1,1 @@
+Detailed process of how water quality data (pH, conductivity, turbidity) and flow rates are measured and transmitted.
