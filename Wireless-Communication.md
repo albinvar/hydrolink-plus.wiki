@@ -1,0 +1,1 @@
+Details on how GSM/LoRa is used for communication between the devices and the cloud.
