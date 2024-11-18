@@ -108,12 +108,12 @@ The HydroLink Plus React Native Consumer App provides a user-friendly platform f
 ## App Architecture
 
 ```mermaid
-graph TD;
-    A[UI Components] --> B[Redux Toolkit State];
-    B --> C[API Layer (Axios)];
-    C --> D[Authority Server API];
-    A --> E[Navigation (React Navigation)];
-    E --> F[Screens];
+graph TD
+    A[UI Components] --> B[Redux Toolkit State]
+    B --> C[API Layer (Axios)]
+    C --> D[Authority Server API]
+    A --> E[Navigation (React Navigation)]
+    E --> F[Screens]
 ```
 
 - **UI Layer**: Built with React Native components and styled using Tailwind CSS.
