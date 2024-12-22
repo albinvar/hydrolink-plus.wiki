@@ -10,24 +10,25 @@ Welcome to the **HydroLink Plus** documentation! This is your comprehensive guid
 ## 🚀 Quick Links  
 
 ### 🔧 Setup and Installation  
-- [3D Printing Case](#3d-printing-case)  
-- [Power Management and Deep Sleep](#power-management-and-deep-sleep)  
-- [Firmware Design](#firmware-design)  
-- [Over-the-Air (OTA) Updates](#over-the-air-ota-updates)  
+- [Overview](https://github.com/albinvar/hydrolink-plus/wiki/Installation-and-Setup)
+- [3D Printing Case](https://github.com/albinvar/hydrolink-plus/wiki/3D-Printed-Casing)  
+- [Power Management and Deep Sleep](https://github.com/albinvar/hydrolink-plus/wiki/Power-Management-and-Deep-Sleep)  
+- [Firmware Design](https://github.com/albinvar/hydrolink-plus/wiki/Firmware-Design)  
+- [Over-the-Air (OTA) Updates](https://github.com/albinvar/hydrolink-plus/wiki/Over%E2%80%90the%E2%80%90Air-(OTA)-Updates)  
 
 ### 🖥️ Software and Portals  
-- [Next.js Laravel Authority Portal](#nextjs-laravel-authority-portal)  
-- [React Native Consumer App](#react-native-consumer-app)  
+- [Next.js Laravel Authority Portal](https://github.com/albinvar/hydrolink-plus/wiki/Next-Js---Laravel-Authority-Portal)  
+- [React Native Consumer App](https://github.com/albinvar/hydrolink-plus/wiki/React-Native-Consumer-App)  
 
 ### 📊 Insights and Advanced Features  
-- [Predictive Maintenance](#predictive-maintenance)  
-- [AI/ML Features](#ai-ml-features)  
+- [Predictive Maintenance](https://github.com/albinvar/hydrolink-plus/wiki/Predictive-Maintenance)  
+- [AI/ML Features](https://github.com/albinvar/hydrolink-plus/wiki/AI-ML-Features)  
 
 ### 📋 Supporting Resources  
-- [Database Schema](#database-schema)  
-- [PCB Schematics](#pcb-schematics)  
-- [References & Resources](#references-resources)  
-- [Contributors](#contributors)  
+- [Database Schema](https://github.com/albinvar/hydrolink-plus/wiki/Database-Schema)  
+- [PCB Schematics](https://github.com/albinvar/hydrolink-plus/wiki/PCB-Schematics)  
+- [References & Resources](https://github.com/albinvar/hydrolink-plus/wiki/References-&-Resources)  
+- [Contributors](https://github.com/albinvar/hydrolink-plus/wiki/Contributors)  
 
 ---
 
